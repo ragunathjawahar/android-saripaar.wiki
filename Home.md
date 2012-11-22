@@ -9,4 +9,6 @@
 
 ### Useful Links ###
  - Release blog - [Live by the rules baby! At least a few ;)](http://honeyicejelly.blogspot.in/2012/09/live-by-rules-baby-at-least-few.html)
- - StackOverflow answer - [Form validation library for Android?](http://stackoverflow.com/questions/6613321/form-validation-library-for-android)
+ - StackOverflow Answers
+     - [Android form validation UI library](http://stackoverflow.com/a/13012846/421372)
+     - [Form validation library for Android?](http://stackoverflow.com/questions/6613321/form-validation-library-for-android)

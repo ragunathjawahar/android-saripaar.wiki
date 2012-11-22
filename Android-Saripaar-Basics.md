@@ -1,6 +1,6 @@
 Android Saripaar is a simple rule-based validation library for Android. The library began with the following design goals:
 
- - To create a powerful but easy to use library.
+ - To create a powerful and easy to use library.
  - Eliminate boiler-plate code.
  - Isolate validation logic.
  - Make asynchronous validations seamless.

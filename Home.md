@@ -6,6 +6,7 @@
 * [[Custom Rules and Asynchronous Validation]]
 * [[Properties]]
 * [[Usage with AndroidAnnotations Framework]]
+* [[FAQs]]
 
 ### Useful Links ###
  - Release blog - [Live by the rules baby! At least a few ;)](http://honeyicejelly.blogspot.in/2012/09/live-by-rules-baby-at-least-few.html)

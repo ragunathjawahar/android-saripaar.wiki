@@ -1,5 +1,5 @@
 ### Android Saripaar Documentation ###
-* [[Android Validation - The Basics]]
+* [[Android Saripaar Basics]]
 * [[Annotations]]
 * [[Built-in Rules]]
 * [[Composite Rules]]

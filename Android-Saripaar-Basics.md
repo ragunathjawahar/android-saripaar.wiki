@@ -30,6 +30,19 @@ Rule<EditText> allowMartiansOnlyRule = new Rule<EditText>("Oops… only Martians
 
 Not just trivial rules, you can also write long running operations in a `Rule`. Validation logic that involves network operations, database queries, file access, content providers, intensive computations, etc., can be enclosed within a `Rule` with the luxury of writing them synchronously.
 
+```java
+Rule<EditText> domainNameMustBeUniqueRule = new Rule<EditText>("Domain name already taken.") {
+
+    @Override
+    public boolean isValid(EditText domainNameEditText) {
+        String domainName = domainNameEditText.getText().toString();
+
+        SomeRestFacade facade = new SomeRestFacade(API_KEY);
+        return facade.isDomainNameAvailable(domainName);
+    }
+};
+```
+
 And when you need to validate those, Saripaar will offload them to a background `AsyncTask` and report back with appropriate callbacks.
 
   [Rule]: https://github.com/ragunathjawahar/android-saripaar/blob/master/src/com/mobsandgeeks/saripaar/Rule.java

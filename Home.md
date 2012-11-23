@@ -4,8 +4,8 @@
 * [[Built-in Rules]]
 * [[Composite Rules]]
 * [[Custom Rules and Asynchronous Validation]]
-* [[Properties]]
 * [[Usage with AndroidAnnotations Framework]]
+* [[Tips & Tricks]]
 * [[FAQs]]
 
 ### Useful Links ###

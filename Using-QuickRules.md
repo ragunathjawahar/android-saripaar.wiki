@@ -1,4 +1,4 @@
-# Using QuickRule
+# Using QuickRules
 
 `QuickRule` is a shortcut for creating custom validation rules almost instantly. You can also assign a `sequence` to it, in case you want the rule to be validated in the desired sequence. This is same as the `sequence` attribute found in Saripaar annotations. To create your rule, you should extend from `QuickRule`.
 
